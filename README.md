@@ -1,6 +1,6 @@
 # Collin B. George
 
-Pre-medical student working full time in patient care at the University of Washington. I came to medicine after more than fifteen years in security and national-security work, first through independent research and then as an engineer at Pacific Northwest National Laboratory and the U.S. Department of State. I bring that work's habits with me: find how systems fail, design for human error and keep an honest record.
+Pre-medical student working full time in patient care at the University of Washington. I came to medicine after more than fifteen years in security and national-security work, first through independent research and then as an engineer at Pacific Northwest National Laboratory and the U.S. Department of State. The work habits I bring with me: find how systems fail, design for human error and keep an honest record.
 
 **Portfolio:** [collinbgeorge.com](https://collinbgeorge.com/) · **MCAT study app:** [mcat.collinbgeorge.com](https://mcat.collinbgeorge.com) · **Sanctir:** [sanctir.com](https://sanctir.com/)
 
