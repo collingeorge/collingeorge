@@ -1,6 +1,6 @@
 # Collin B. George
 
-Pre-medical student working in patient care at the University of Washington. I came to medicine after more than fifteen years in national-security that spanned counterterrorism, counterproliferation, sanctions cybersecurity and export controls.  I server as an engineer and analyst at Pacific Northwest National Laboratory, the U.S. Department of State and contracted on sponsored projects across U.S. Military and intelligence agencies. The work habits I bring with me: find how systems fail, design for human error and keep an honest record.
+Pre-medical student working in patient care at the University of Washington. I came to medicine after more than fifteen years of national-security work spanning counterterrorism, counterproliferation, sanctions, cybersecurity and export controls. I served as an engineer and analyst at Pacific Northwest National Laboratory and the U.S. Department of State, and as a contractor on sponsored projects for U.S. military and intelligence agencies. The work habits I bring with me: find how systems fail, design for human error and keep an honest record.
 
 **Clinical portfolio:** [collinbgeorge.com](https://collinbgeorge.com/) · **MCAT study app:** [mcat.collinbgeorge.com](https://mcat.collinbgeorge.com) · **Sanctir:** [sanctir.com](https://sanctir.com/) · **FleetWatch:** [fleetwatch.sanctir.com](https://fleetwatch.sanctir.com/)
 
